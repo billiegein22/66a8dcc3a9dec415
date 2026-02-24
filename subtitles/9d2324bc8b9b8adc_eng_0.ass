@@ -1,0 +1,271 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.68,0:00:15.56,Default,,0,0,0,,-[snarls]\N-[gasps]
+Dialogue: 0,0:00:15.65,0:00:18.07,Default,,0,0,0,,Stop stalling, Lucy-Goosey.
+Dialogue: 0,0:00:18.15,0:00:21.45,Default,,0,0,0,,Get that Scepter\Nfrom this living landslide,
+Dialogue: 0,0:00:21.53,0:00:25.91,Default,,0,0,0,,or I will destroy all of your friends.
+Dialogue: 0,0:00:25.99,0:00:29.66,Default,,0,0,0,,I'm not sure we're actually all friends.
+Dialogue: 0,0:00:29.74,0:00:33.62,Default,,0,0,0,,I mean, at one point, yes,\Nbut things got really complicated.
+Dialogue: 0,0:00:33.71,0:00:36.21,Default,,0,0,0,,There's trust issues, secrets of the past,
+Dialogue: 0,0:00:36.29,0:00:38.38,Default,,0,0,0,,Halloween candy, and not enough.
+Dialogue: 0,0:00:38.46,0:00:41.09,Default,,0,0,0,,Shut your snout, pig.
+Dialogue: 0,0:00:41.67,0:00:43.51,Default,,0,0,0,,Sorry, I talk when I'm nervous.
+Dialogue: 0,0:00:43.59,0:00:45.76,Default,,0,0,0,,I get nervous\Nwhen my life is about to end.
+Dialogue: 0,0:00:45.84,0:00:47.13,Default,,0,0,0,,It's really…
+Dialogue: 0,0:00:48.30,0:00:50.97,Default,,0,0,0,,Okay, message received. I'll stop talking.
+Dialogue: 0,0:00:53.27,0:00:54.31,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:00:59.23,0:01:02.65,Default,,0,0,0,,I have to be up-front with you.\NI'm not sure I know how to do this.
+Dialogue: 0,0:01:02.73,0:01:04.27,Default,,0,0,0,,Less talk, more Scepter.
+Dialogue: 0,0:01:16.96,0:01:18.67,Default,,0,0,0,,Does Lucy know what she's doing?
+Dialogue: 0,0:01:18.75,0:01:22.59,Default,,0,0,0,,How could anybody know how to get\Na Primus Scepter out of a rock-thing?
+Dialogue: 0,0:01:25.05,0:01:27.22,Default,,0,0,0,,This creature is too powerful to fight.
+Dialogue: 0,0:01:31.18,0:01:32.52,Default,,0,0,0,,How could anyone beat it?
+Dialogue: 0,0:01:37.06,0:01:38.73,Default,,0,0,0,,Not a good idea.
+Dialogue: 0,0:01:41.52,0:01:42.77,Default,,0,0,0,,I don't beat it.
+Dialogue: 0,0:01:42.86,0:01:46.03,Default,,0,0,0,,Being Primus\Nisn't about ruling over magic.
+Dialogue: 0,0:01:46.11,0:01:48.45,Default,,0,0,0,,It's about serving the magic world.
+Dialogue: 0,0:02:31.20,0:02:34.20,Default,,0,0,0,,It's magic.\NIt's bound to be a little extra.
+Dialogue: 0,0:03:02.69,0:03:05.65,Default,,0,0,0,,Yes! The Scepter is mine!
+Dialogue: 0,0:03:11.07,0:03:13.41,Default,,0,0,0,,I am the new Primus!
+Dialogue: 0,0:03:13.49,0:03:14.33,Default,,0,0,0,,Elyse!
+Dialogue: 0,0:03:14.95,0:03:20.46,Default,,0,0,0,,I don't know you, but I do need your help\Nnow that you're the rightful Primus.
+Dialogue: 0,0:03:21.50,0:03:22.42,Default,,0,0,0,,Whatever.
+Dialogue: 0,0:03:22.50,0:03:25.59,Default,,0,0,0,,I always knew\NI was better than you, Santana.
+Dialogue: 0,0:03:25.67,0:03:27.67,Default,,0,0,0,,This is it.
+Dialogue: 0,0:03:28.25,0:03:30.21,Default,,0,0,0,,Proof of my greatness!
+Dialogue: 0,0:03:31.42,0:03:34.42,Default,,0,0,0,,I'm gonna be the best leader\Nin Bureau history.
+Dialogue: 0,0:03:34.51,0:03:36.93,Default,,0,0,0,,I'm totally gonna crush it!
+Dialogue: 0,0:03:43.02,0:03:47.19,Default,,0,0,0,,Well, that happened.\NThat really just happened.
+Dialogue: 0,0:03:47.27,0:03:51.15,Default,,0,0,0,,Whoa! Oh, I really wish I could talk,\Nso I could make a joke right now.
+Dialogue: 0,0:03:51.65,0:03:53.65,Default,,0,0,0,,Oh, wait, I can!
+Dialogue: 0,0:03:53.74,0:03:56.83,Default,,0,0,0,,Looks like Elyse's magic\Nhas got as flat as she is.
+Dialogue: 0,0:04:04.54,0:04:05.79,Default,,0,0,0,,Lucy! Watch out!
+Dialogue: 0,0:04:11.46,0:04:13.42,Default,,0,0,0,,Stay back, Shak. This could get messy.
+Dialogue: 0,0:04:13.51,0:04:16.39,Default,,0,0,0,,It's pretty messy already. Just ask Elyse.
+Dialogue: 0,0:04:17.51,0:04:19.64,Default,,0,0,0,,You don't get to just tell me what to do.
+Dialogue: 0,0:04:21.93,0:04:23.35,Default,,0,0,0,,Scepter's on the move.
+Dialogue: 0,0:04:35.24,0:04:37.20,Default,,0,0,0,,Try holding on to this next time?
+Dialogue: 0,0:04:39.41,0:04:41.45,Default,,0,0,0,,I'll draw it away… maybe.
+Dialogue: 0,0:04:47.08,0:04:48.12,Default,,0,0,0,,Rude!
+Dialogue: 0,0:04:50.80,0:04:51.63,Default,,0,0,0,,Nope.
+Dialogue: 0,0:05:00.60,0:05:03.73,Default,,0,0,0,,Better do something quick.\NI can't keep him busy for long.
+Dialogue: 0,0:05:08.77,0:05:09.94,Default,,0,0,0,,Out of my way, pig.
+Dialogue: 0,0:05:18.78,0:05:23.33,Default,,0,0,0,,I guess that means there's one part of you\Nthat's still not full demon.
+Dialogue: 0,0:05:38.89,0:05:41.48,Default,,0,0,0,,Shak, I told you, stay out of this.
+Dialogue: 0,0:06:08.62,0:06:13.17,Default,,0,0,0,,I can't believe it.\NShe served magic by saving Hoagie?
+Dialogue: 0,0:06:15.05,0:06:17.05,Default,,0,0,0,,Does this mean what I think it does?
+Dialogue: 0,0:06:26.77,0:06:28.65,Default,,0,0,0,,Shak's the new Primus?
+Dialogue: 0,0:06:32.61,0:06:34.11,Default,,0,0,0,,I'm the boss now?
+Dialogue: 0,0:06:34.19,0:06:36.73,Default,,0,0,0,,Of, like, the whole Bureau of Magic?
+Dialogue: 0,0:06:37.40,0:06:39.69,Default,,0,0,0,,And all before\Nyou get your driver's license.
+Dialogue: 0,0:06:40.36,0:06:41.99,Default,,0,0,0,,The magic world is wild.
+Dialogue: 0,0:06:44.08,0:06:47.08,Default,,0,0,0,,We can figure all of this out together,\None step at a time.
+Dialogue: 0,0:06:47.16,0:06:50.08,Default,,0,0,0,,But right now, Shak,\Nyou have to come with us before--
+Dialogue: 0,0:06:51.54,0:06:53.00,Default,,0,0,0,,Stay away from my sister.
+Dialogue: 0,0:07:04.51,0:07:05.51,Default,,0,0,0,,Everyone okay?
+Dialogue: 0,0:07:05.60,0:07:06.94,Default,,0,0,0,,Are we dead?
+Dialogue: 0,0:07:07.01,0:07:10.10,Default,,0,0,0,,No, when you're dying,\Nyou see a bright light.
+Dialogue: 0,0:07:11.48,0:07:13.77,Default,,0,0,0,,The light! Don't go into the light!
+Dialogue: 0,0:07:17.36,0:07:19.15,Default,,0,0,0,,Okay, ha-ha.
+Dialogue: 0,0:07:19.24,0:07:23.16,Default,,0,0,0,,But we can all agree what happens\Nin a cave-in stays in a cave-in.
+Dialogue: 0,0:07:24.57,0:07:26.49,Default,,0,0,0,,Can we all agree on that, though?
+Dialogue: 0,0:07:26.99,0:07:29.49,Default,,0,0,0,,That ledge kept us\Nfrom being crushed to death.
+Dialogue: 0,0:07:29.58,0:07:31.50,Default,,0,0,0,,But now, there's no way out.
+Dialogue: 0,0:07:31.58,0:07:32.50,Default,,0,0,0,,No problem.
+Dialogue: 0,0:07:32.58,0:07:35.62,Default,,0,0,0,,There's a spell that shatters rock\Nlike there's no tomorrow.
+Dialogue: 0,0:07:35.71,0:07:36.54,Default,,0,0,0,,Stop!
+Dialogue: 0,0:07:36.63,0:07:39.34,Default,,0,0,0,,You blast that rubble,\Nand there will be no tomorrow.
+Dialogue: 0,0:07:39.42,0:07:41.76,Default,,0,0,0,,All that rock will fall down on top of us.
+Dialogue: 0,0:07:41.84,0:07:43.63,Default,,0,0,0,,Fair point. So, what do we do?
+Dialogue: 0,0:07:43.72,0:07:46.18,Default,,0,0,0,,Okay, people,\Nwe may be in here for a while.
+Dialogue: 0,0:07:46.26,0:07:48.60,Default,,0,0,0,,First step,\Nwe need to ration food and water.
+Dialogue: 0,0:07:48.68,0:07:49.51,Default,,0,0,0,,What do we got?
+Dialogue: 0,0:07:51.73,0:07:52.73,Default,,0,0,0,,Nothing.
+Dialogue: 0,0:07:52.81,0:07:55.06,Default,,0,0,0,,Seriously? Like, nothing?
+Dialogue: 0,0:07:55.15,0:07:58.32,Default,,0,0,0,,Not even, like, half a pack of mints?
+Dialogue: 0,0:07:58.40,0:08:02.15,Default,,0,0,0,,I rode here in a frog's mouth.\NI didn't exactly pack a picnic basket.
+Dialogue: 0,0:08:02.24,0:08:05.99,Default,,0,0,0,,We're gonna starve in here!\NWe have to get out!
+Dialogue: 0,0:08:06.07,0:08:08.20,Default,,0,0,0,,Hoagie, it's not food,
+Dialogue: 0,0:08:08.28,0:08:11.33,Default,,0,0,0,,but I always carry\Nsome water to stay hydrated.
+Dialogue: 0,0:08:11.41,0:08:13.08,Default,,0,0,0,,Yes! Water! Give me!
+Dialogue: 0,0:08:14.33,0:08:16.33,Default,,0,0,0,,Actually, I have another use for this.
+Dialogue: 0,0:08:20.84,0:08:22.72,Default,,0,0,0,,Your use is to waste it?
+Dialogue: 0,0:08:22.80,0:08:24.51,Default,,0,0,0,,Have a little faith, Hoagie.
+Dialogue: 0,0:08:34.85,0:08:36.69,Default,,0,0,0,,-How could you?\N-What?
+Dialogue: 0,0:08:36.77,0:08:38.65,Default,,0,0,0,,What do you mean "What?"
+Dialogue: 0,0:08:38.73,0:08:41.69,Default,,0,0,0,,The 20 tons of rock\Nyou dropped on our friends.
+Dialogue: 0,0:08:41.78,0:08:43.91,Default,,0,0,0,,They'll get out of there eventually.
+Dialogue: 0,0:08:43.99,0:08:46.49,Default,,0,0,0,,But they're not our friends.\NThey never were.
+Dialogue: 0,0:08:48.74,0:08:50.53,Default,,0,0,0,,All we can count on is us.
+Dialogue: 0,0:08:50.62,0:08:52.50,Default,,0,0,0,,Can I count on you, though?
+Dialogue: 0,0:08:52.58,0:08:55.25,Default,,0,0,0,,I dreamed of finding my lost brother.
+Dialogue: 0,0:08:55.33,0:08:57.33,Default,,0,0,0,,The one who took me to the mountains,
+Dialogue: 0,0:08:57.42,0:08:59.97,Default,,0,0,0,,who put birthday candles\Non a slice of pizza
+Dialogue: 0,0:09:00.04,0:09:01.63,Default,,0,0,0,,because he burnt the cake,
+Dialogue: 0,0:09:01.71,0:09:04.09,Default,,0,0,0,,who promised to teach me to track.
+Dialogue: 0,0:09:04.17,0:09:06.17,Default,,0,0,0,,But you're not him, are you?
+Dialogue: 0,0:09:06.68,0:09:11.14,Default,,0,0,0,,Whatever happened to you,\Nit took my brother away.
+Dialogue: 0,0:09:11.64,0:09:13.85,Default,,0,0,0,,Stop it, Shak. This is me.
+Dialogue: 0,0:09:13.93,0:09:16.22,Default,,0,0,0,,I just… I need your help.
+Dialogue: 0,0:09:16.31,0:09:19.02,Default,,0,0,0,,Help you? I just saved you.
+Dialogue: 0,0:09:19.11,0:09:23.03,Default,,0,0,0,,Look at me. In this demon form?\NDo I look saved?
+Dialogue: 0,0:09:25.36,0:09:27.32,Default,,0,0,0,,I just need one more thing from you.
+Dialogue: 0,0:09:27.41,0:09:28.95,Default,,0,0,0,,I need you to open that door.
+Dialogue: 0,0:09:29.03,0:09:31.32,Default,,0,0,0,,Not only will it start a new age of magic,
+Dialogue: 0,0:09:31.41,0:09:34.00,Default,,0,0,0,,but it's the only way\NI can turn into my real self.
+Dialogue: 0,0:09:34.58,0:09:37.87,Default,,0,0,0,,And now you're the only person\Non the planet who can open it.
+Dialogue: 0,0:09:39.83,0:09:43.33,Default,,0,0,0,,You want me back? Open that door. Please.
+Dialogue: 0,0:09:44.76,0:09:46.55,Default,,0,0,0,,After this, I'm done.
+Dialogue: 0,0:09:46.63,0:09:48.84,Default,,0,0,0,,I'm going back for Daniel and the others.
+Dialogue: 0,0:09:48.93,0:09:51.77,Default,,0,0,0,,Yes, absolutely. Of course, we'll do that.
+Dialogue: 0,0:09:51.85,0:09:54.56,Default,,0,0,0,,Okay, it's gonna take\Nall your concentration.
+Dialogue: 0,0:09:55.39,0:09:58.77,Default,,0,0,0,,Send all your magical energy\Nthrough the Scepter.
+Dialogue: 0,0:10:05.99,0:10:06.82,Default,,0,0,0,,Wait.
+Dialogue: 0,0:10:07.49,0:10:09.62,Default,,0,0,0,,Wait, we're back on that creepy island.
+Dialogue: 0,0:10:09.70,0:10:12.79,Default,,0,0,0,,Are those super healing monsters\Ngonna come for me again?
+Dialogue: 0,0:10:12.87,0:10:14.50,Default,,0,0,0,,The last time that they…
+Dialogue: 0,0:10:14.58,0:10:18.17,Default,,0,0,0,,We're safe up here at the temple.\NJust don't think about them, Shak.
+Dialogue: 0,0:10:18.79,0:10:20.88,Default,,0,0,0,,Clear your mind and concentrate.
+Dialogue: 0,0:10:28.05,0:10:31.39,Default,,0,0,0,,Okay. Focus.
+Dialogue: 0,0:10:49.95,0:10:50.99,Default,,0,0,0,,Give me the Scepter!
+Dialogue: 0,0:10:54.12,0:10:57.29,Default,,0,0,0,,See, Shak?\NI told you Daniel doesn't care about us.
+Dialogue: 0,0:10:57.37,0:10:59.04,Default,,0,0,0,,He wants the power for himself!
+Dialogue: 0,0:10:59.12,0:11:01.29,Default,,0,0,0,,I hope you're just this dense
+Dialogue: 0,0:11:01.37,0:11:04.21,Default,,0,0,0,,and don't know you're about to endanger\Nthe whole world.
+Dialogue: 0,0:11:04.71,0:11:05.84,Default,,0,0,0,,This is over, Jayce.
+Dialogue: 0,0:11:16.51,0:11:17.68,Default,,0,0,0,,Daniel, man!
+Dialogue: 0,0:11:17.77,0:11:21.40,Default,,0,0,0,,Listen, you're not seeing the big picture.
+Dialogue: 0,0:11:21.48,0:11:22.98,Default,,0,0,0,,We can do this together.
+Dialogue: 0,0:11:23.06,0:11:26.61,Default,,0,0,0,,Dude, you literally just tried to kill me.
+Dialogue: 0,0:11:26.69,0:11:27.98,Default,,0,0,0,,They want to stop us.
+Dialogue: 0,0:11:28.07,0:11:31.62,Default,,0,0,0,,-You have to open the door. Now!\N-Don't let Jayce into that temple.
+Dialogue: 0,0:11:31.70,0:11:34.24,Default,,0,0,0,,If he opens that Coffer\Nand unleashes Dread Magic,
+Dialogue: 0,0:11:34.32,0:11:35.78,Default,,0,0,0,,the whole world is over.
+Dialogue: 0,0:11:35.87,0:11:38.54,Default,,0,0,0,,This is your last chance to save me.\NHurry!
+Dialogue: 0,0:11:40.41,0:11:41.70,Default,,0,0,0,,I don't…
+Dialogue: 0,0:11:41.79,0:11:43.25,Default,,0,0,0,,Shak, don't do it! We…
+Dialogue: 0,0:11:43.33,0:11:45.67,Default,,0,0,0,,If you love me, you'll open the door!
+Dialogue: 0,0:11:49.55,0:11:51.93,Default,,0,0,0,,Shak? Shak!
+Dialogue: 0,0:11:52.01,0:11:54.01,Default,,0,0,0,,-No!\N-Sorry, Daniel.
+Dialogue: 0,0:11:54.09,0:11:55.55,Default,,0,0,0,,He's my brother.
+Dialogue: 0,0:11:56.39,0:11:57.56,Default,,0,0,0,,Shak!
+Dialogue: 0,0:12:17.12,0:12:19.66,Default,,0,0,0,,Jayce, what's happening?
+Dialogue: 0,0:12:19.74,0:12:21.41,Default,,0,0,0,,I'm sorry, sis.
+Dialogue: 0,0:12:21.50,0:12:24.50,Default,,0,0,0,,If only you hadn't\Npicked up the Scepter, but you did.
+Dialogue: 0,0:12:25.21,0:12:27.09,Default,,0,0,0,,Jayce!
+Dialogue: 0,0:12:28.04,0:12:28.88,Default,,0,0,0,,Help!
+Dialogue: 0,0:12:52.19,0:12:53.48,Default,,0,0,0,,What happened to her?
+Dialogue: 0,0:12:54.78,0:12:57.57,Default,,0,0,0,,Is she in this thing somehow?\NMaybe we can get her out.
+Dialogue: 0,0:12:59.87,0:13:02.37,Default,,0,0,0,,She's gone.\NThere's no magic left in there.
+Dialogue: 0,0:13:02.45,0:13:03.87,Default,,0,0,0,,What did you do?
+Dialogue: 0,0:13:04.87,0:13:07.25,Default,,0,0,0,,Come on. I'll show you where she is.
+Dialogue: 0,0:13:20.30,0:13:23.30,Default,,0,0,0,,Shak's in here somewhere?
+Dialogue: 0,0:13:32.19,0:13:33.23,Default,,0,0,0,,She's a statue?
+Dialogue: 0,0:13:34.82,0:13:36.95,Default,,0,0,0,,I don't think these are statues, Daniel.
+Dialogue: 0,0:13:37.03,0:13:39.57,Default,,0,0,0,,That's right.\NYou're looking at the Spellbounds.
+Dialogue: 0,0:13:39.66,0:13:40.74,Default,,0,0,0,,In the flesh.
+Dialogue: 0,0:13:40.83,0:13:43.04,Default,,0,0,0,,Well, not flesh…
+Dialogue: 0,0:13:43.70,0:13:45.08,Default,,0,0,0,,This was the price.
+Dialogue: 0,0:13:45.16,0:13:47.12,Default,,0,0,0,,The cost of opening the temple for me.
+Dialogue: 0,0:13:47.21,0:13:49.71,Default,,0,0,0,,A cost she didn't know\Nshe was gonna have to pay.
+Dialogue: 0,0:13:52.63,0:13:55.01,Default,,0,0,0,,It's her. It's really her.
+Dialogue: 0,0:13:55.09,0:13:57.18,Default,,0,0,0,,How could you do that to your sister?
+Dialogue: 0,0:13:57.26,0:13:58.72,Default,,0,0,0,,You think I wanted this?
+Dialogue: 0,0:13:58.80,0:14:01.55,Default,,0,0,0,,Shak was precious to me, my only family.
+Dialogue: 0,0:14:01.64,0:14:03.02,Default,,0,0,0,,Then why did you do it?
+Dialogue: 0,0:14:03.10,0:14:04.89,Default,,0,0,0,,It was supposed to be you!
+Dialogue: 0,0:14:04.97,0:14:08.06,Default,,0,0,0,,Why do you think\NI dragged you along all that time?
+Dialogue: 0,0:14:08.14,0:14:10.35,Default,,0,0,0,,You think you're that special\Nof a Tracker?
+Dialogue: 0,0:14:11.98,0:14:14.19,Default,,0,0,0,,You were supposed to wield the Scepter!
+Dialogue: 0,0:14:14.28,0:14:15.99,Default,,0,0,0,,You should be here in stone,
+Dialogue: 0,0:14:16.07,0:14:18.57,Default,,0,0,0,,back with the Spellbounds,\Nwhere you belong.
+Dialogue: 0,0:14:18.65,0:14:22.78,Default,,0,0,0,,-But you let it happen to your sister.\N-This is bigger than me and my family.
+Dialogue: 0,0:14:22.87,0:14:24.45,Default,,0,0,0,,This is bigger than all of us!
+Dialogue: 0,0:14:24.54,0:14:26.50,Default,,0,0,0,,The world needs Dread Magic.
+Dialogue: 0,0:14:26.58,0:14:29.08,Default,,0,0,0,,A new golden age, where magic can grow
+Dialogue: 0,0:14:29.16,0:14:31.33,Default,,0,0,0,,and assert its power over this world.
+Dialogue: 0,0:14:31.42,0:14:33.92,Default,,0,0,0,,It's time to restore what was lost.
+Dialogue: 0,0:14:35.46,0:14:37.13,Default,,0,0,0,,Answer me one question.
+Dialogue: 0,0:14:37.21,0:14:39.59,Default,,0,0,0,,Am I really talking with Jayce right now?
+Dialogue: 0,0:14:39.68,0:14:41.68,Default,,0,0,0,,Or is this Dread Magic itself?
+Dialogue: 0,0:14:42.97,0:14:43.80,Default,,0,0,0,,Does it matter?
+Dialogue: 0,0:14:49.48,0:14:50.40,Default,,0,0,0,,Guess not.
+Dialogue: 0,0:14:53.73,0:14:55.48,Default,,0,0,0,,Actually, you know what?
+Dialogue: 0,0:14:57.78,0:15:00.20,Default,,0,0,0,,I'm done holding back.
+Dialogue: 0,0:15:28.93,0:15:30.97,Default,,0,0,0,,Daniel! He's gonna open it!
+Dialogue: 0,0:15:41.57,0:15:42.49,Default,,0,0,0,,What's happening?
+Dialogue: 0,0:15:54.96,0:15:56.29,Default,,0,0,0,,Oh no! Bright light!
+Dialogue: 0,0:15:56.88,0:15:59.01,Default,,0,0,0,,Tell me I'm not dead. Right, Hoagie?
+Dialogue: 0,0:15:59.80,0:16:00.93,Default,,0,0,0,,Hoagie?
+Dialogue: 0,0:16:13.56,0:16:14.81,Default,,0,0,0,,What's happening?
+Dialogue: 0,0:16:15.73,0:16:17.48,Default,,0,0,0,,Why am I seeing all this?
+Dialogue: 0,0:16:32.45,0:16:33.28,Default,,0,0,0,,Dad?
+Dialogue: 0,0:16:52.02,0:16:54.31,Default,,0,0,0,,Daniel of the Spellbounds.
+Dialogue: 0,0:16:55.14,0:16:58.73,Default,,0,0,0,,Our Coffer must have acted\Nas a family totem for you.
+Dialogue: 0,0:16:59.27,0:17:01.40,Default,,0,0,0,,I'm actually seeing you this time.
+Dialogue: 0,0:17:01.48,0:17:04.90,Default,,0,0,0,,My friends are in trouble.\NI need to get them before it's too late!
+Dialogue: 0,0:17:04.99,0:17:08.79,Default,,0,0,0,,Don't worry.\NOnly fractions of a second have passed.
+Dialogue: 0,0:17:08.87,0:17:11.08,Default,,0,0,0,,Time flows very differently here.
+Dialogue: 0,0:17:11.16,0:17:14.71,Default,,0,0,0,,Just help me!\NTell me how to end Dread Magic!
+Dialogue: 0,0:17:14.79,0:17:17.13,Default,,0,0,0,,Dread Magic cannot be defeated.
+Dialogue: 0,0:17:17.83,0:17:19.92,Default,,0,0,0,,No. There has to be a way.
+Dialogue: 0,0:17:20.00,0:17:24.96,Default,,0,0,0,,The Spellbounds long searched\Nfor a way to destroy it, without success.
+Dialogue: 0,0:17:27.80,0:17:30.39,Default,,0,0,0,,But we did find a way to seal it away.
+Dialogue: 0,0:17:30.47,0:17:32.97,Default,,0,0,0,,An ultimate Soul Box.
+Dialogue: 0,0:17:33.06,0:17:34.06,Default,,0,0,0,,The Coffer?
+Dialogue: 0,0:17:34.14,0:17:35.27,Default,,0,0,0,,Correct.
+Dialogue: 0,0:17:35.89,0:17:39.14,Default,,0,0,0,,But to seal it, a sacrifice was required.
+Dialogue: 0,0:17:39.65,0:17:42.99,Default,,0,0,0,,My fellow Spellbounds\Nlost all their magic essence,
+Dialogue: 0,0:17:43.07,0:17:44.74,Default,,0,0,0,,turning them to stone.
+Dialogue: 0,0:17:47.07,0:17:49.16,Default,,0,0,0,,So, why did Shak turn to stone?
+Dialogue: 0,0:17:49.24,0:17:50.99,Default,,0,0,0,,A locking spell.
+Dialogue: 0,0:17:51.08,0:17:53.96,Default,,0,0,0,,To ensure that anyone\Nwho came for Dread Magic
+Dialogue: 0,0:17:54.04,0:17:56.63,Default,,0,0,0,,would not do so selfishly.
+Dialogue: 0,0:17:56.71,0:18:00.63,Default,,0,0,0,,They, too, would have to make\Nthe ultimate sacrifice.
+Dialogue: 0,0:18:03.21,0:18:07.30,Default,,0,0,0,,I was the last of the Spellbounds,\Nfirst of the Primuses,
+Dialogue: 0,0:18:07.38,0:18:11.26,Default,,0,0,0,,entrusted with the one item\Nthat kept Dread Magic locked away.
+Dialogue: 0,0:18:13.39,0:18:15.73,Default,,0,0,0,,The Scepter is powerless now.
+Dialogue: 0,0:18:15.81,0:18:20.27,Default,,0,0,0,,The legacy has ended,\Nbut a new legacy can unfold.
+Dialogue: 0,0:18:20.77,0:18:23.44,Default,,0,0,0,,What's in the spell\Nto lock Dread Magic back up?
+Dialogue: 0,0:18:24.02,0:18:28.15,Default,,0,0,0,,Daniel, why do you think\Nwe hid the Coffer on this island?
+Dialogue: 0,0:18:30.70,0:18:33.95,Default,,0,0,0,,Daniel, don't let him open the Coffer!
+Dialogue: 0,0:18:35.12,0:18:38.00,Default,,0,0,0,,The pain of stopping Dread Magic.
+Dialogue: 0,0:18:38.08,0:18:41.71,Default,,0,0,0,,Loss of my friends,\Nit's more than I could bear.
+Dialogue: 0,0:18:50.38,0:18:51.26,Default,,0,0,0,,Daniel!
+Dialogue: 0,0:19:07.44,0:19:09.28,Default,,0,0,0,,Body slam!
+Dialogue: 0,0:19:09.36,0:19:11.95,Default,,0,0,0,,Nice try. I always hated you most.
+Dialogue: 0,0:19:22.00,0:19:25.46,Default,,0,0,0,,If it wasn't for you, I'm not sure\NI could've come this far, Daniel.
+Dialogue: 0,0:19:25.54,0:19:29.00,Default,,0,0,0,,I'd thank you, but you know,\NI'm just not the grateful type.
+Dialogue: 0,0:19:33.59,0:19:36.93,Default,,0,0,0,,Finally, we can make our self whole.
+Dialogue: 0,0:19:37.01,0:19:37.93,Default,,0,0,0,,No!
+Dialogue: 0,0:19:52.70,0:19:53.58,Default,,0,0,0,,Hoagie!
+Dialogue: 0,0:19:56.28,0:19:57.41,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:19:58.66,0:20:00.20,Default,,0,0,0,,I don't think any of us are.
+Dialogue: 0,0:20:10.76,0:20:12.68,Default,,0,0,0,,You just never quit, huh?
+Dialogue: 0,0:20:12.76,0:20:14.68,Default,,0,0,0,,Time you played for the winning team.
+Dialogue: 0,0:20:25.81,0:20:26.85,Default,,0,0,0,,Daniel!
+Dialogue: 0,0:20:32.65,0:20:33.69,Default,,0,0,0,,No!
+Dialogue: 0,0:20:50.50,0:20:51.83,Default,,0,0,0,,Daniel, stop!
+Dialogue: 0,0:20:55.05,0:20:56.39,Default,,0,0,0,,You're our friend.
+Dialogue: 0,0:20:56.47,0:20:58.72,Default,,0,0,0,,No, he's my friend now.
+Dialogue: 0,0:21:07.77,0:21:09.94,Default,,0,0,0,,What did you do to me?
+Dialogue: 0,0:21:13.24,0:21:14.49,Default,,0,0,0,,I'm just playing.
+Dialogue: 0,0:21:15.36,0:21:18.03,Default,,0,0,0,,There's actually nothing you can do\Nto stop me now.
+Dialogue: 0,0:21:18.12,0:21:22.29,Default,,0,0,0,,Dread Magic's more powerful\Nthan anything you can dream of.
+Dialogue: 0,0:21:22.37,0:21:24.62,Default,,0,0,0,,Daniel, take care of that trash for me.
+Dialogue: 0,0:21:28.54,0:21:30.21,Default,,0,0,0,,Get off of me!
+Dialogue: 0,0:21:36.05,0:21:37.22,Default,,0,0,0,,Danny, no!
+Dialogue: 0,0:21:46.94,0:21:48.94,Default,,0,0,0,,[closing theme music plays]
+Dialogue: 0,0:22:18.13,0:22:20.88,Default,,0,0,0,,[closing theme music ends]
+Dialogue: 0,0:22:20.97,0:22:24.47,Default,,0,0,0,,[robot whirring]
